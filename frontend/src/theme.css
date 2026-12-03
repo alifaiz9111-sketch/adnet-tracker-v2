@@ -1,0 +1,183 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg-main: #0F172A;
+  --bg-secondary: #1E293B;
+  --bg-card: #111827;
+  --border-subtle: #334155;
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+  --accent-primary: #3B82F6;
+  --accent-hover: #2563EB;
+  --danger-bg: #7F1D1D;
+  --danger-text: #FECACA;
+  --success-bg: #14532D;
+  --success-text: #BBF7D0;
+  --radius-25: 25px;
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: var(--font-inter);
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-inter);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ali-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-25);
+  padding: 20px;
+}
+
+.ali-panel {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-25);
+  padding: 16px;
+}
+
+.ali-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 50;
+}
+
+.ali-modal {
+  width: 100%;
+  max-width: 760px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-25);
+  padding: 24px;
+}
+
+.ali-input,
+.ali-select,
+.ali-textarea {
+  width: 100%;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-25);
+  padding: 10px 16px;
+  font-family: var(--font-inter);
+  font-size: 14px;
+  line-height: 1.4;
+  outline: none;
+}
+
+.ali-input:focus,
+.ali-select:focus,
+.ali-textarea:focus {
+  border-color: var(--accent-primary);
+}
+
+.ali-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--accent-primary);
+  color: #FFFFFF;
+  border: 1px solid transparent;
+  border-radius: var(--radius-25);
+  padding: 10px 18px;
+  font-family: var(--font-inter);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.ali-btn:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.ali-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ali-btn-secondary {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.ali-btn-secondary:hover:not(:disabled) {
+  background-color: #273549;
+}
+
+.ali-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-25);
+}
+
+.ali-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ali-table th,
+.ali-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+}
+
+.ali-table th {
+  background-color: var(--bg-secondary);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ali-row-clickable:hover td {
+  background-color: var(--bg-secondary);
+  cursor: pointer;
+}
+
+.ali-error-box {
+  background-color: var(--danger-bg);
+  color: var(--danger-text);
+  border: 1px solid #991B1B;
+  border-radius: var(--radius-25);
+  padding: 12px 16px;
+  font-size: 14px;
+}
+
+.ali-success-box {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid #166534;
+  border-radius: var(--radius-25);
+  padding: 12px 16px;
+  font-size: 14px;
+}
