@@ -4,8 +4,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from app.config import settings
 from app.db import close_pool, open_pool, ping_db
-from app.routers import auth_router, users_rbac
-
+from app.routers import auth_router, billing, dashboard, jobs, users_rbac
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
@@ -30,6 +29,9 @@ app.add_middleware(
 # Register routers right after `app` and middleware are initialized
 app.include_router(auth_router.router)
 app.include_router(users_rbac.router)
+app.include_router(jobs.router)
+app.include_router(billing.router)
+app.include_router(dashboard.router)
 
 
 @app.get("/health")
